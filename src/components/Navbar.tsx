@@ -11,7 +11,7 @@ const NAV_LINKS: NavLink[] = [
   { name: 'À propos',     path: '/about' },
   { name: 'Services',     path: '/services' },
   { name: 'Réalisations & Équipe', path: '/portfolio' },
-  //{ name: 'Équipe',       path: '/team' },
+  //{ name: 'Équipe',       path: '/portfolio' },
   { name: 'Contact',      path: '/contact' },
 ];
 

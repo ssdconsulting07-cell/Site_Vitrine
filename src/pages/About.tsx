@@ -158,7 +158,7 @@ export default function About() {
               Démarrer un projet
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
             </Link>
-            <Link to="/team" className="btn-secondary">Rencontrer l'équipe</Link>
+            <Link to="/portfolio" className="btn-secondary">Rencontrer l'équipe</Link>
           </motion.div>
         </div>
       </section>
@@ -394,7 +394,7 @@ export default function About() {
                 <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
               </Link>
               <Link
-                to="/team"
+                to="/portfolio"
                 className="border-2 border-white/40 text-white hover:bg-white/10 px-10 py-5 rounded-2xl font-bold text-lg transition-all inline-block"
               >
                 Voir l'équipe
