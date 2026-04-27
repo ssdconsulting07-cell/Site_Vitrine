@@ -49,7 +49,7 @@ const Footer = () => {
         <div className="max-w-7xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-[var(--foreground)] font-bold text-lg">
             Un projet en tête ?{' '}
-            <span className="text-brand-primary">Parlons-en.</span>
+            <span className="text-brand-primary">Parlons-en . </span>
           </p>
           <Link
             to="/contact"

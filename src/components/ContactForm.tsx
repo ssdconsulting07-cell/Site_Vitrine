@@ -1,18 +1,43 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react'; // Ajout de useRef
 import { Send, CheckCircle2 } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion } from 'framer-motion';
 import { cn } from '../lib/utils';
+import emailjs from '@emailjs/browser'; // Import du moteur
 
 const ContactForm = () => {
+  const formRef = useRef<HTMLFormElement>(null); // Référence pour le formulaire
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
 
-  const handleSubmit = (e: React.FormEvent) => {
+const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (!formRef.current) return;
+
     setStatus('sending');
-    // Simulate API call
-    setTimeout(() => {
+
+    try {
+      // 1. Transmission INTERNE (Pour SSD Consulting)
+      await emailjs.sendForm(
+        'service_6zt92a7',
+        'template_2hqlp1f', 
+        formRef.current,
+        'zoDssjLwqjh3lPOhW'
+      );
+
+      // 2. Transmission CLIENT (Accusé de réception)
+      // Note : On utilise l'ID de ton template "Auto-Reply" (image 2)
+      await emailjs.sendForm(
+        'service_6zt92a7',
+        'template_zpmfo6x', 
+        formRef.current,
+        'zoDssjLwqjh3lPOhW'
+      );
+
       setStatus('success');
-    }, 1500);
+    } catch (error) {
+      console.error('EmailJS Error:', error);
+      setStatus('error');
+      alert("Erreur lors de la transmission. Réessayez ou contactez-nous par téléphone.");
+    }
   };
 
   if (status === 'success') {
@@ -27,7 +52,7 @@ const ContactForm = () => {
         </div>
         <h3 className="text-2xl font-bold">Message envoyé !</h3>
         <p className="text-[var(--muted)]">
-          Merci de nous avoir contactés. Notre équipe vous répondra dans les plus brefs délais.
+          Merci de nous avoir contactés. L'équipe SSD vous répondra dans les plus brefs délais.
         </p>
         <button
           onClick={() => setStatus('idle')}
@@ -43,13 +68,14 @@ const ContactForm = () => {
   const labelClasses = "text-xs font-bold uppercase tracking-wider text-[var(--muted)]";
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-6">
+    <form ref={formRef} onSubmit={handleSubmit} className="space-y-6">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         <div className="space-y-2">
           <label className={labelClasses}>Nom complet</label>
           <input
             required
             type="text"
+            name="user_name" // Variable EmailJS : {{user_name}}
             placeholder="Votre nom"
             className={inputClasses}
           />
@@ -59,6 +85,7 @@ const ContactForm = () => {
           <input
             required
             type="email"
+            name="user_email" // Variable EmailJS : {{user_email}}
             placeholder="votre@email.com"
             className={inputClasses}
           />
@@ -71,6 +98,7 @@ const ContactForm = () => {
           <input
             required
             type="tel"
+            name="user_phone" // Variable EmailJS : {{user_phone}}
             placeholder="+221 ..."
             className={inputClasses}
           />
@@ -78,7 +106,7 @@ const ContactForm = () => {
         <div className="space-y-2">
           <label className={labelClasses}>Type de projet</label>
           <div className="relative">
-            <select className={cn(inputClasses, "appearance-none")}>
+            <select name="project_type" className={cn(inputClasses, "appearance-none")}>
               <option value="web">Développement Web</option>
               <option value="mobile">Application Mobile</option>
               <option value="design">UI/UX Design</option>
@@ -95,6 +123,7 @@ const ContactForm = () => {
         <label className={labelClasses}>Message</label>
         <textarea
           required
+          name="message" // Variable EmailJS : {{message}}
           rows={5}
           placeholder="Décrivez votre projet..."
           className={cn(inputClasses, "resize-none")}
@@ -104,7 +133,7 @@ const ContactForm = () => {
       <button
         disabled={status === 'sending'}
         type="submit"
-        className="btn-primary w-full flex items-center justify-center gap-3"
+        className="btn-primary w-full flex items-center justify-center gap-3 py-4"
       >
         {status === 'sending' ? (
           <div className="w-6 h-6 border-2 border-white/30 border-t-white rounded-full animate-spin" />
