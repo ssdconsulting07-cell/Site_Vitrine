@@ -5,7 +5,7 @@ import Home from './pages/Home';
 import About from './pages/About';
 import Services from './pages/Services';
 import Portfolio from './pages/Portfolio';
-import Team from './pages/portfolio';
+import Team from './pages/Portfolio';
 import Contact from './pages/Contact';
 
 // Scroll to top on route change
