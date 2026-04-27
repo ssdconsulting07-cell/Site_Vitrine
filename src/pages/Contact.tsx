@@ -23,7 +23,7 @@ const CONTACT_INFOS = [
     icon: Phone,
     label: 'Téléphones',
     values: [
-      { display: '+221 77 229 86 84', href: 'tel:+221772298684' },
+      { display: '+221 77 527 89 80', href: 'tel:+221772298684' },
       { display: '+221 77 527 89 80', href: 'tel:+221775278980' },
       { display: '+221 76 548 90 19', href: 'tel:+221765489019' },
     ],

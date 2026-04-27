@@ -8,28 +8,25 @@ import {
   FaInstagram,
   FaWhatsapp,
   FaGithub,
-  FaTiktok,
-  FaEnvelope
+  FaTiktok
 } from 'react-icons/fa6';
 
 const SOCIALS: { Icon: React.ElementType; href: string; label: string }[] = [
-  { Icon: FaLinkedinIn, href: '#',                              label: 'LinkedIn' },
-  { Icon: FaXTwitter,   href: '#',                              label: 'X / Twitter' },
-  { Icon: FaGithub,     href: '#',                              label: 'GitHub' },
-  { Icon: FaWhatsapp,   href: 'https://wa.me/221772298684',     label: 'WhatsApp' },
-  { Icon: FaTiktok,     href: '#',                              label: 'TikTok' },
-  { Icon: FaEnvelope,   href: 'mailto:ssdconsulting07@gmail.com', label: 'Email' },
-  { Icon: FaInstagram,  href: '#',                              label: 'Instagram' },
-  { Icon: FaFacebookF,  href: '#',                              label: 'Facebook' },
+  { Icon: FaLinkedinIn, href: '#', label: 'LinkedIn' },
+  { Icon: FaXTwitter,   href: '#', label: 'X / Twitter' },
+  { Icon: FaGithub,     href: '#', label: 'GitHub' },
+  { Icon: FaWhatsapp,   href: 'https://wa.me/221775278980', label: 'WhatsApp' },
+  { Icon: FaTiktok,     href: '#', label: 'TikTok' },
+  { Icon: FaInstagram,  href: '#', label: 'Instagram' },
+  { Icon: FaFacebookF,  href: '#', label: 'Facebook' },
 ];
 
 const NAV_LINKS = [
-  { label: 'Accueil',      to: '/' },
-  { label: 'À propos',     to: '/about' },
-  { label: 'Services',     to: '/services' },
-  { label: 'Réalisations', to: '/portfolio' },
-  { label: 'Équipe',       to: '/team' },
-  { label: 'Contact',      to: '/contact' },
+  { label: 'Accueil',               to: '/' },
+  { label: 'À propos',              to: '/about' },
+  { label: 'Services',              to: '/services' },
+  { label: 'Réalisations & Équipe', to: '/portfolio' },
+  { label: 'Contact',               to: '/contact' },
 ];
 
 const EXPERTISE = [
@@ -82,13 +79,15 @@ const Footer = () => {
             De l'idée au produit, on s'en charge.
           </p>
 
-          {/* Socials */}
+          {/* Socials (Envelope removed) */}
           <div className="flex flex-wrap gap-2">
             {SOCIALS.map(({ Icon, href, label }) => (
               <a
                 key={label}
                 href={href}
                 aria-label={label}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-9 h-9 rounded-xl bg-[var(--accent)] flex items-center justify-center text-[var(--muted)] hover:bg-brand-primary hover:text-white transition-all shadow-sm"
               >
                 <Icon size={15} />
@@ -134,7 +133,7 @@ const Footer = () => {
           </ul>
         </div>
 
-        {/* Contact */}
+        {/* Contact (Plain text - No href) */}
         <div className="space-y-6">
           <h4 className="font-bold text-xs uppercase tracking-widest text-[var(--foreground)] mb-6">
             Contact
@@ -146,27 +145,18 @@ const Footer = () => {
             </div>
             <div className="flex items-center gap-3">
               <Phone className="text-brand-primary shrink-0" size={16} />
-              <a
-                href="tel:+221772298684"
-                className="hover:text-brand-primary transition-colors"
-              >
-                +221 77 229 86 84
-              </a>
+              <span>+221 77 527 89 80 , +221 77 469 13 12</span>
+              
             </div>
             <div className="flex items-center gap-3">
               <Mail className="text-brand-primary shrink-0" size={16} />
-              <a
-                href="mailto:ssdconsulting07@gmail.com"
-                className="hover:text-brand-primary transition-colors break-all"
-              >
-                ssdconsulting07@gmail.com
-              </a>
+              <span className="break-all">ssdconsulting07@gmail.com</span>
             </div>
           </div>
 
           {/* WhatsApp quick CTA */}
           <a
-            href="https://wa.me/221772298684"
+            href="https://wa.me/221775278980"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-xs font-bold text-brand-primary border border-brand-primary/30 rounded-xl px-4 py-2.5 hover:bg-brand-primary hover:text-white transition-all"
