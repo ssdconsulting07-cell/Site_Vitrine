@@ -31,7 +31,7 @@ export const TEAM: TeamMember[] = [
     role: 'Développeur Frontend',
     skills: ['React', 'Tailwind CSS', 'TypeScript'],
     bio: 'Expert en création d\'interfaces web modernes et réactives.',
-    avatar: '' // pas d’image → fallback auto 👍
+    avatar: '/mamadoundiaye.jpeg' // pas d’image → fallback auto 👍
   },
   {
     id: '5',
