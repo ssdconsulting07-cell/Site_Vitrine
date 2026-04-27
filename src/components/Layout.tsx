@@ -1,10 +1,16 @@
-import React from 'react';
-import { Outlet } from 'react-router-dom';
+import React, { useEffect } from 'react';
+import { Outlet, useLocation } from 'react-router-dom';
 import Navbar from './Navbar';
 import Footer from './Footer';
-import WhatsAppButton from './WhatsAppButton';
 
 const Layout = () => {
+  const { pathname } = useLocation();
+
+  // Scroll to top on route change
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [pathname]);
+
   return (
     <div className="min-h-screen flex flex-col">
       <Navbar />
@@ -12,7 +18,6 @@ const Layout = () => {
         <Outlet />
       </main>
       <Footer />
-      <WhatsAppButton />
     </div>
   );
 };

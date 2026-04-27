@@ -1,11 +1,17 @@
-export interface TeamMember {
+export type TeamMember = {
   id: string;
   name: string;
   role: string;
-  skills: string[];
-  bio: string;
-  image: string;
-}
+  skills?: string[];
+  bio?: string;
+
+  avatar?: string;     
+  github?: string;
+  linkedin?: string;
+  twitter?: string;
+
+  image?: string;      
+};
 
 export interface Project {
   id: string;

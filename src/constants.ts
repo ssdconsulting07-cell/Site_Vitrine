@@ -7,7 +7,7 @@ export const TEAM: TeamMember[] = [
     role: 'CEO & Fondateur',
     skills: ['Management', 'Stratégie', 'Innovation'],
     bio: 'Visionnaire et leader, Modou dirige SSD Consulting avec une passion pour l\'excellence technologique.',
-    image: ''
+    avatar: '/modoundiaye.jpeg'
   },
   {
     id: '2',
@@ -15,7 +15,7 @@ export const TEAM: TeamMember[] = [
     role: 'Développeur Backend',
     skills: ['Laravel', 'Node.js', 'PostgreSQL'],
     bio: 'Expert en architecture serveur et en gestion de bases de données complexes.',
-    image: ''
+    avatar: '/ndongombathie.jpeg'
   },
   {
     id: '3',
@@ -23,7 +23,7 @@ export const TEAM: TeamMember[] = [
     role: 'Développeur Mobile',
     skills: ['Flutter', 'React Native', 'Swift'],
     bio: 'Spécialiste de la création d\'applications mobiles fluides et performantes.',
-    image: ''
+    avatar: '/aliounedrame.jpeg'
   },
   {
     id: '4',
@@ -31,23 +31,23 @@ export const TEAM: TeamMember[] = [
     role: 'Développeur Frontend',
     skills: ['React', 'Tailwind CSS', 'TypeScript'],
     bio: 'Expert en création d\'interfaces web modernes et réactives.',
-    image: ''
+    avatar: '' // pas d’image → fallback auto 👍
   },
   {
     id: '5',
     name: 'Malick Diallo',
-    role: 'Développeur Fullstack',
-    skills: ['Node.js', 'React', 'MongoDB'],
-    bio: 'Développeur polyvalent capable de gérer des projets de bout en bout.',
-    image: ''
+    role: 'UI/UX Designer',
+    skills: ['Figma', 'Adobe XD', 'Prototypage'],
+    bio: 'Passionné par la création d\'interfaces intuitives et d\'expériences utilisateur mémorables.',
+    avatar: '/malickdiallo.jpeg'
   },
   {
     id: '6',
     name: 'Malick Niang',
-    role: 'UI/UX Designer',
-    skills: ['Figma', 'Adobe XD', 'Prototypage'],
-    bio: 'Passionné par la création d\'interfaces intuitives et d\'expériences utilisateur mémorables.',
-    image: ''
+    role: 'Développeur Fullstack',
+    skills: ['Node.js', 'React', 'MongoDB'],
+    bio: 'Développeur polyvalent capable de gérer des projets de bout en bout.',
+    avatar: '/malickniang.jpeg'
   },
   {
     id: '7',
@@ -55,7 +55,7 @@ export const TEAM: TeamMember[] = [
     role: 'Spécialiste QA & Intégration',
     skills: ['Testing', 'CI/CD', 'Performance'],
     bio: 'Garant de la qualité et de la performance de toutes nos solutions digitales.',
-    image: ''
+    avatar: '/attafall.jpeg'
   }
 ];
 
