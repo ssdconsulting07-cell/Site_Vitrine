@@ -199,7 +199,7 @@ const Terminal: React.FC = () => {
           <span className="w-3 h-3 rounded-full bg-red-400/80" />
           <span className="w-3 h-3 rounded-full bg-yellow-400/80" />
           <span className="w-3 h-3 rounded-full bg-green-400/80" />
-          <span className="ml-3 text-xs text-[var(--muted)] font-mono">ssd-cli — zsh</span>
+          <span className="ml-3 text-xs text-[var(--muted)] font-mono">ssd-cli zsh</span>
         </div>
 
         {/* Body */}
@@ -283,8 +283,8 @@ const OFFERINGS = [
 ];
 
 const PROCESS = [
-  { icon: MessageSquare, step: '01', title: 'Comprendre votre besoin', desc: "On écoute d'abord. Objectifs, contraintes, cible — tout est cadré avant d'écrire la première ligne de code." },
-  { icon: Layers,        step: '02', title: 'Concevoir la solution',   desc: 'Design, architecture, choix des technos — tout est validé avec vous avant de lancer le développement.' },
+  { icon: MessageSquare, step: '01', title: 'Comprendre votre besoin', desc: "On écoute d'abord. Objectifs, contraintes, cible tout est cadré avant d'écrire la première ligne de code." },
+  { icon: Layers,        step: '02', title: 'Concevoir la solution',   desc: 'Design, architecture, choix des technos tout est validé avec vous avant de lancer le développement.' },
   { icon: Code,          step: '03', title: 'Développer & Tester',     desc: 'Sprints cadrés, livrables réguliers, tests rigoureux. Vous suivez en temps réel.' },
   { icon: Rocket,        step: '04', title: 'Déployer & Accompagner',  desc: 'Mise en production, formation, suivi post-lancement. On reste à vos côtés bien après la livraison.' },
 ];
@@ -338,7 +338,7 @@ export default function Home() {
           <div className="absolute bottom-[-10%] left-[-5%] w-[400px] h-[400px] bg-brand-secondary/5 rounded-full blur-[100px]" />
         </div>
 
-        {/* Content — two columns on large screens */}
+        {/* Content two columns on large screens */}
         <div className="container-max relative z-10 flex flex-col lg:flex-row items-center gap-16">
 
           {/* Left: text */}
@@ -364,7 +364,7 @@ export default function Home() {
               className="text-[var(--muted)] text-lg md:text-xl max-w-xl leading-relaxed"
             >
               Sen Solution Digitale Consulting conçoit et développe les solutions digitales des entreprises,
-              startups et entrepreneurs qui veulent aller vite, aller loin — et ne pas s'y reprendre à deux fois.
+              startups et entrepreneurs qui veulent aller vite, aller loin et ne pas s'y reprendre à deux fois.
             </motion.p>
 
             <motion.div
@@ -399,8 +399,6 @@ export default function Home() {
           initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.2 }}
           className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-[var(--muted)] z-10"
         >
-          <span className="text-xs tracking-widest uppercase">Découvrir</span>
-          <ChevronDown size={18} className="animate-bounce" />
         </motion.div>
       </section>
 
@@ -417,7 +415,7 @@ export default function Home() {
           <div className="space-y-4">
             <h2 className="text-4xl md:text-5xl font-bold">Ce qu'on fait concrètement</h2>
             <p className="text-[var(--muted)] max-w-xl text-lg">
-              Sites web, apps mobile, design d'interfaces, refonte de solutions — on couvre l'intégralité de votre projet digital.
+              Sites web, apps mobile, design d'interfaces, refonte de solutions on couvre l'intégralité de votre projet digital.
             </p>
           </div>
           <Link to="/services" className="btn-secondary flex-shrink-0">Voir tout</Link>
@@ -536,10 +534,10 @@ export default function Home() {
                 <h3 className="text-3xl font-bold">Notre conviction</h3>
                 <p className="text-[var(--muted)] leading-relaxed">
                   "La technologie n'est pas une fin en soi. Ce qui compte, c'est ce qu'elle permet à votre
-                  business de faire — mieux, plus vite, à plus grande échelle. C'est pourquoi on commence
+                  business de faire mieux, plus vite, à plus grande échelle. C'est pourquoi on commence
                   toujours par comprendre votre métier avant de parler de code."
                 </p>
-                <p className="font-bold text-brand-primary"><i>— L'équipe Sen Solution Digitale Consulting —</i></p>
+                <p className="font-bold text-brand-primary"><i>L'équipe Sen Solution Digitale Consulting </i></p>
               </div>
             </div>
           </div>

@@ -71,7 +71,7 @@ const TIMELINE = [
   {
     year: '2022',
     title: 'Les premiers hackathons',
-    desc: "Trois hackathons. Trois occasions de transformer des idées en produits en 48h. On revient avec des médailles — et la certitude qu'on peut faire ça pour de vrai. ",
+    desc: "Trois hackathons. Trois occasions de transformer des idées en produits en 48h. On revient avec des médailles et la certitude qu'on peut faire ça pour de vrai. ",
   },
   {
     year: '2023',
@@ -86,7 +86,7 @@ const TIMELINE = [
 ];
 
 const TEAM_HIGHLIGHTS = [
-  { icon: Code2, label: 'Stack moderne', desc: 'React, Node, Flutter, Python — on maîtrise les technos qui comptent.' },
+  { icon: Code2, label: 'Stack moderne', desc: 'React, Node, Flutter, Python on maîtrise les technos qui comptent.' },
   { icon: Award, label: 'Reconnus',      desc: "3 hackathons, autant de podiums. L'excellence n'est pas un accident." },
   { icon: Zap,   label: 'Réactifs',      desc: "Disponibles 24/7, réponse en moins d'une heure sur chaque urgence." },
 ];
@@ -185,12 +185,12 @@ export default function About() {
             <Target size={28} />
           </div>
           <div className="space-y-1">
-            <span className="text-xs font-black tracking-widest text-brand-primary/50 uppercase">01 — Mission</span>
+            <span className="text-xs font-black tracking-widest text-brand-primary/50 uppercase">01 Mission</span>
             <h3 className="text-2xl font-bold">Notre Mission</h3>
           </div>
           <p className="text-[var(--muted)] leading-relaxed">
             Accompagner nos clients dans la création de solutions digitales innovantes, performantes et durables.
-            On ne se contente pas de coder — on crée de la valeur, on transforme des idées en produits qui fonctionnent.
+            On ne se contente pas de coder on crée de la valeur, on transforme des idées en produits qui fonctionnent.
           </p>
         </motion.div>
 
@@ -205,11 +205,11 @@ export default function About() {
             <Eye size={28} />
           </div>
           <div className="space-y-1">
-            <span className="text-xs font-black tracking-widest text-brand-primary/50 uppercase">02 — Vision</span>
+            <span className="text-xs font-black tracking-widest text-brand-primary/50 uppercase">02 Vision</span>
             <h3 className="text-2xl font-bold">Notre Vision</h3>
           </div>
           <p className="text-[var(--muted)] leading-relaxed">
-            Devenir le partenaire technologique de référence en Afrique de l'Ouest — reconnu pour la qualité de son code,
+            Devenir le partenaire technologique de référence en Afrique de l'Ouest reconnu pour la qualité de son code,
             son éthique de travail et l'impact transformateur de ses solutions numériques.
           </p>
         </motion.div>
@@ -220,7 +220,7 @@ export default function About() {
         <div className="text-center space-y-4 max-w-2xl mx-auto">
           <h2 className="text-4xl md:text-5xl font-bold">Notre Histoire</h2>
           <p className="text-[var(--muted)] text-lg">
-            Pas une startup sortie de nulle part — une équipe forgée sur des années de projets, de défis et de complicité.
+            Pas une startup sortie de nulle part une équipe forgée sur des années de projets, de défis et de complicité.
           </p>
         </div>
 
@@ -240,12 +240,12 @@ export default function About() {
                   i % 2 === 0 ? '' : 'md:flex-row-reverse'
                 }`}
               >
-                {/* Year bubble — centre */}
+                {/* Year bubble centre */}
                 <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-brand-primary text-white font-bold text-xs items-center justify-center z-10 shadow-lg shadow-brand-primary/30">
                   {item.year}
                 </div>
 
-                {/* Content — alternate sides */}
+                {/* Content alternate sides */}
                 <div className={`${i % 2 === 0 ? 'md:pr-16 md:text-right' : 'md:col-start-2 md:pl-16'}`}>
                   <div className="card-base p-8 space-y-3 hover:border-brand-primary/40 hover:-translate-y-1 transition-all">
                     <div className="flex items-center gap-3 md:hidden">
@@ -314,11 +314,11 @@ export default function About() {
               <h3 className="text-2xl font-bold">Notre conviction</h3>
               <p className="text-[var(--muted)] leading-relaxed text-lg">
                 "La technologie n'est pas une fin en soi. Ce qui compte, c'est ce qu'elle permet à votre business de faire
-                — mieux, plus vite, à plus grande échelle. C'est pourquoi on commence toujours par comprendre votre métier
+                mieux, plus vite, à plus grande échelle. C'est pourquoi on commence toujours par comprendre votre métier
                 avant de parler de code."
               </p>
               <p className="font-bold text-brand-primary text-sm">
-                <i>— L'équipe Sen Solution Digitale Consulting —</i>
+                <i>L'équipe Sen Solution Digitale Consulting </i>
               </p>
             </div>
           </motion.div>
@@ -333,7 +333,7 @@ export default function About() {
             <div className="card-base p-8 space-y-2">
               <h3 className="text-xl font-bold">Une équipe, pas des prestataires</h3>
               <p className="text-[var(--muted)] text-sm leading-relaxed">
-                Basés à Dakar, 4 experts complémentaires — design, frontend, backend, mobile.
+                Basés à Dakar, 4 experts complémentaires design, frontend, backend, mobile.
                 On s'implique dans votre projet comme si c'était le nôtre.
               </p>
             </div>
@@ -383,7 +383,7 @@ export default function About() {
               Prêt à construire<br />quelque chose de grand ?
             </h2>
             <p className="text-white/80 text-lg max-w-xl mx-auto">
-              Rencontrons-nous. On parle de votre projet, on vous dit comment on peut vous aider — sans engagement, sans jargon.
+              Rencontrons-nous. On parle de votre projet, on vous dit comment on peut vous aider sans engagement, sans jargon.
             </p>
             <div className="flex flex-wrap justify-center gap-4 pt-2">
               <Link

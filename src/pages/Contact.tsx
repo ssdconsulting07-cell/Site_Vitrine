@@ -23,9 +23,7 @@ const CONTACT_INFOS = [
     icon: Phone,
     label: 'Téléphones',
     values: [
-      { display: '+221 77 527 89 80', href: 'tel:+221775278980' },
-      { display: '+221 76 548 90 19', href: 'tel:+221765489019' },
-      { display: '+221 77 527 89 80', href: 'tel:+221772298684' },
+      { display: '+221 76 826 31 44', href: 'tel:+221768263144' },
     ],
     
     sub: 'Lun–Ven, 9h–18h',
@@ -51,15 +49,15 @@ const FAQS = [
   },
   {
     q: 'Vous travaillez avec des clients hors du Sénégal ?',
-    a: "Absolument. On collabore à distance sans friction — appels vidéo, outils de suivi partagés, livrables réguliers. La géographie n'est pas un obstacle.",
+    a: "Absolument. On collabore à distance sans friction appels vidéo, outils de suivi partagés, livrables réguliers. La géographie n'est pas un obstacle.",
   },
   {
     q: 'Comment se passe le devis ?',
-    a: "Envoyez-nous votre besoin via le formulaire. On revient avec une proposition claire, un délai réaliste et un prix transparent — sous 48h, sans engagement.",
+    a: "Envoyez-nous votre besoin via le formulaire. On revient avec une proposition claire, un délai réaliste et un prix transparent sous 48h, sans engagement.",
   },
   {
     q: "Que se passe-t-il après la livraison ?",
-    a: "On reste. Formation, support post-lancement, maintenance évolutive — on accompagne votre produit sur le long terme, pas juste jusqu'au go-live.",
+    a: "On reste. Formation, support post-lancement, maintenance évolutive on accompagne votre produit sur le long terme, pas juste jusqu'au go-live.",
   },
 ];
 
@@ -253,7 +251,7 @@ const Contact = () => {
 
           {/* WhatsApp CTA card */}
           <motion.a
-            href="https://wa.me/221775278980"
+            href="https://wa.me/221768263144"
             target="_blank"
             rel="noopener noreferrer"
             initial={{ opacity: 0, x: -24 }}
@@ -343,7 +341,7 @@ const Contact = () => {
             </p>
             <div className="flex flex-wrap justify-center gap-4 pt-4">
               <a
-                href="https://wa.me/221775278980"
+                href="https://wa.me/221768263144"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white text-brand-primary hover:bg-white/90 px-10 py-5 rounded-2xl font-bold text-lg transition-all shadow-xl inline-flex items-center gap-2 group"

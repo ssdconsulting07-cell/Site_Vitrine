@@ -39,7 +39,7 @@ export const ServiceCard: React.FC<{ service: Service; index: number }> = ({ ser
         {service.description}
       </p>
 
-      {/* Details — collapsible */}
+      {/* Details collapsible */}
       <AnimatePresence initial={false}>
         {expanded && (
           <motion.ul
@@ -125,7 +125,7 @@ export const ProjectCard: React.FC<{ project: Project; index: number }> = ({ pro
         {/* Title */}
         <h3 className="text-xl font-bold text-white mb-2">{project.title}</h3>
 
-        {/* Description — revealed on hover */}
+        {/* Description revealed on hover */}
         <p className="text-slate-300 text-sm leading-relaxed mb-4 line-clamp-2 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">
           {project.description}
         </p>

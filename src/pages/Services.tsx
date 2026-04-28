@@ -128,7 +128,7 @@ export default function Services() {
             transition={{ delay: 0.2 }}
             className="text-[var(--muted)] text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"
           >
-            Sites web, apps mobile, design d'interfaces, maintenance — on couvre l'intégralité
+            Sites web, apps mobile, design d'interfaces, maintenance on couvre l'intégralité
             de votre projet digital avec des technos modernes et une approche orientée résultat.
           </motion.p>
 
@@ -167,7 +167,7 @@ export default function Services() {
           <div className="space-y-3">
             <h2 className="text-4xl md:text-5xl font-bold">Ce qu'on fait concrètement</h2>
             <p className="text-[var(--muted)] text-lg max-w-xl">
-              Chaque service est taillé pour répondre à un besoin précis — pas de package générique,
+              Chaque service est taillé pour répondre à un besoin précis pas de package générique,
               pas de solution copiée-collée.
             </p>
           </div>
@@ -227,7 +227,7 @@ export default function Services() {
         <div className="text-center space-y-4 max-w-xl mx-auto">
           <h2 className="text-4xl md:text-5xl font-bold">Technologies & outils</h2>
           <p className="text-[var(--muted)] text-lg">
-            On sélectionne les technos les plus adaptées — pas les plus en vogue.
+            On sélectionne les technos les plus adaptées pas les plus en vogue.
           </p>
         </div>
 
@@ -320,7 +320,7 @@ export default function Services() {
             </h2>
             <p className="text-white/80 text-lg max-w-xl mx-auto">
               Décrivez-nous votre besoin. On vous revient avec une approche claire,
-              un délai réaliste et un devis transparent — sans engagement.
+              un délai réaliste et un devis transparent sans engagement.
             </p>
             <div className="flex flex-wrap justify-center gap-4 pt-2">
               <Link

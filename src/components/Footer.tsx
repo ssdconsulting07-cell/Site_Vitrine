@@ -12,13 +12,13 @@ import {
 } from 'react-icons/fa6';
 
 const SOCIALS: { Icon: React.ElementType; href: string; label: string }[] = [
-  { Icon: FaLinkedinIn, href: '#', label: 'LinkedIn' },
-  { Icon: FaXTwitter,   href: '#', label: 'X / Twitter' },
-  { Icon: FaGithub,     href: '#', label: 'GitHub' },
-  { Icon: FaWhatsapp,   href: 'https://wa.me/221775278980', label: 'WhatsApp' },
+  { Icon: FaLinkedinIn, href: 'https://www.linkedin.com/in/ssd-consulting-429046407?utm_source=share_via&utm_content=profile&utm_medium=member_ios', label: 'LinkedIn' },
+  { Icon: FaXTwitter,   href: 'https://x.com/ssdconsulting07?s=21', label: 'X / Twitter' },
+  { Icon: FaGithub,     href: 'https://github.com/ssdconsulting07-cell', label: 'GitHub' },
+  { Icon: FaWhatsapp,   href: 'https://wa.me/221768263144', label: 'WhatsApp' },
   { Icon: FaTiktok,     href: 'https://www.tiktok.com/@ssdconsulting07?_r=1&_t=ZS-95tqxqbuH48', label: 'TikTok' },
-  { Icon: FaInstagram,  href: '#', label: 'Instagram' },
-  { Icon: FaFacebookF,  href: '#', label: 'Facebook' },
+  { Icon: FaInstagram,  href: 'https://www.instagram.com/', label: 'Instagram' },
+  { Icon: FaFacebookF,  href: 'https://www.facebook.com/share/1LB6YbBREM/?mibextid=wwXIfr', label: 'Facebook' },
 ];
 
 const NAV_LINKS = [
@@ -75,7 +75,7 @@ const Footer = () => {
           </Link>
 
           <p className="text-[var(--muted)] text-sm leading-relaxed max-w-xs">
-            Sen Solutions Digital Consulting — votre partenaire digital long terme au Sénégal.
+            Sen Solutions Digital Consulting votre partenaire digital long terme au Sénégal.
             De l'idée au produit, on s'en charge.
           </p>
 
@@ -145,7 +145,7 @@ const Footer = () => {
             </div>
             <div className="flex items-center gap-3">
               <Phone className="text-brand-primary shrink-0" size={16} />
-              <span>+221 77 527 89 80 , +221 77 469 13 12</span>
+              <span>+221 76 826 31 44 </span>
               
             </div>
             <div className="flex items-center gap-3">
@@ -156,7 +156,7 @@ const Footer = () => {
 
           {/* WhatsApp quick CTA */}
           <a
-            href="https://wa.me/221775278980"
+            href="https://wa.me/221768263144"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-xs font-bold text-brand-primary border border-brand-primary/30 rounded-xl px-4 py-2.5 hover:bg-brand-primary hover:text-white transition-all"

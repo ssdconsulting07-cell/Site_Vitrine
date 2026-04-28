@@ -18,7 +18,7 @@ const PROJECTS = [
     id: 1,
     title: 'PayTech Dakar',
     category: 'FinTech · Web App',
-    desc: 'Plateforme de paiement mobile-first pour le marché sénégalais — onboarding, tableau de bord et API marchands.',
+    desc: 'Plateforme de paiement mobile-first pour le marché sénégalais onboarding, tableau de bord et API marchands.',
     tags: ['React', 'Node.js', 'PostgreSQL'],
     color: 'from-cyan-500/20 to-blue-500/10',
     accent: '#06b6d4',
@@ -29,7 +29,7 @@ const PROJECTS = [
     id: 2,
     title: 'EduTech SN',
     category: 'EdTech · Mobile',
-    desc: "Application mobile d'apprentissage pour lycéens sénégalais — cours, quiz, suivi de progression.",
+    desc: "Application mobile d'apprentissage pour lycéens sénégalais cours, quiz, suivi de progression.",
     tags: ['Flutter', 'Firebase', 'Figma'],
     color: 'from-violet-500/20 to-purple-500/10',
     accent: '#8b5cf6',
@@ -40,7 +40,7 @@ const PROJECTS = [
     id: 3,
     title: 'Teranga ERP',
     category: 'Enterprise · Dashboard',
-    desc: 'Système de gestion interne pour un groupe sénégalais — RH, stock, facturation, reporting en temps réel.',
+    desc: 'Système de gestion interne pour un groupe sénégalais RH, stock, facturation, reporting en temps réel.',
     tags: ['Next.js', 'Laravel', 'MySQL'],
     color: 'from-emerald-500/20 to-green-500/10',
     accent: '#10b981',
@@ -62,7 +62,7 @@ const PROJECTS = [
     id: 5,
     title: 'Studio 221',
     category: 'Créatif · Site vitrine',
-    desc: 'Site vitrine haut de gamme pour un studio créatif dakarois — animations avancées, galerie immersive.',
+    desc: 'Site vitrine haut de gamme pour un studio créatif dakarois animations avancées, galerie immersive.',
     tags: ['Next.js', 'GSAP', 'Tailwind'],
     color: 'from-rose-500/20 to-pink-500/10',
     accent: '#f43f5e',
@@ -358,7 +358,7 @@ export default function TeamPortfolio() {
             className="text-[var(--muted)] text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"
           >
             Une équipe d’ingénieurs logiciels expérimentés, portée par une expertise complémentaire, une douzaine de projets livrés, trois hackathons au compteur.
-            Voici ceux qui font SSD Consulting — et ce qu'ils ont construit.
+            Voici ceux qui font SSD Consulting et ce qu'ils ont construit.
           </motion.p>
 
           <motion.div
@@ -404,7 +404,7 @@ export default function TeamPortfolio() {
           <div className="space-y-3">
             <h2 className="text-4xl md:text-5xl font-bold">L'équipe derrière le code</h2>
             <p className="text-[var(--muted)] text-lg max-w-xl">
-              Pas des prestataires — des partenaires. On s'implique dans votre projet comme si c'était le nôtre.
+              Pas des prestataires des partenaires. On s'implique dans votre projet comme si c'était le nôtre.
             </p>
           </div>
           <div className="flex items-center gap-2 text-sm text-[var(--muted)] flex-shrink-0">

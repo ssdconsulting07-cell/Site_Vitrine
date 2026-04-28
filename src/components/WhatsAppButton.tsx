@@ -91,7 +91,7 @@ const WhatsAppButton = () => {
           </motion.span>
         </AnimatePresence>
 
-        {/* Ping ring — visible uniquement quand fermé */}
+        {/* Ping ring visible uniquement quand fermé */}
         {!expanded && (
           <span className="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-30" />
         )}

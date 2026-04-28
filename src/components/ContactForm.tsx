@@ -219,7 +219,7 @@ const ContactForm = () => {
         />
       </Field>
 
-      {/* Budget hint — facultatif, pas de validation */}
+      {/* Budget hint facultatif, pas de validation */}
       <div className="space-y-2">
         <label className="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">
           Budget estimé <span className="normal-case font-normal">(facultatif)</span>
@@ -256,7 +256,7 @@ const ContactForm = () => {
       </button>
 
       <p className="text-center text-xs text-[var(--muted)]">
-        Réponse garantie sous 24h — Devis gratuit et sans engagement
+        Réponse garantie sous 24h Devis gratuit et sans engagement
       </p>
     </form>
   );
