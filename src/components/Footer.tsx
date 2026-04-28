@@ -16,7 +16,7 @@ const SOCIALS: { Icon: React.ElementType; href: string; label: string }[] = [
   { Icon: FaXTwitter,   href: '#', label: 'X / Twitter' },
   { Icon: FaGithub,     href: '#', label: 'GitHub' },
   { Icon: FaWhatsapp,   href: 'https://wa.me/221775278980', label: 'WhatsApp' },
-  { Icon: FaTiktok,     href: '#', label: 'TikTok' },
+  { Icon: FaTiktok,     href: 'https://www.tiktok.com/@ssdconsulting07?_r=1&_t=ZS-95tqxqbuH48', label: 'TikTok' },
   { Icon: FaInstagram,  href: '#', label: 'Instagram' },
   { Icon: FaFacebookF,  href: '#', label: 'Facebook' },
 ];
