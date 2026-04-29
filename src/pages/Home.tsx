@@ -240,9 +240,20 @@ function useCounter(target: number, duration: number = 1600, active: boolean = f
 
 interface StatItemProps { value: string; label: string; index: number; inView: boolean; }
 function StatItem({ value, label, index, inView }: StatItemProps) {
-  const num = parseInt(value.replace(/\D/g, ''), 10);
-  const suf = value.replace(/\d/g, '');
-  const c = useCounter(num, 1600, inView);
+  // Détecte si c'est le format spécial 24/7
+  const isTimeFormat = value.includes('/');
+  
+  // Si c'est 24/7, on anime seulement le "24", sinon on garde la logique habituelle
+  const targetNum = isTimeFormat 
+    ? parseInt(value.split('/')[0], 10) 
+    : parseInt(value.replace(/\D/g, ''), 10);
+
+  const suffix = isTimeFormat 
+    ? `/${value.split('/')[1]}` 
+    : value.replace(/\d/g, '');
+
+  const c = useCounter(targetNum, 1600, inView);
+
   return (
     <motion.div
       initial={{ opacity: 0, y: 24 }}
@@ -251,12 +262,15 @@ function StatItem({ value, label, index, inView }: StatItemProps) {
       className="text-center space-y-2"
     >
       <h3 className="text-4xl md:text-5xl font-bold text-brand-primary tabular-nums">
-        {inView ? c : 0}{suf}
+        {inView ? c : 0}{suffix}
       </h3>
-      <p className="text-sm font-medium text-[var(--muted)] uppercase tracking-widest">{label}</p>
+      <p className="text-sm font-medium text-[var(--muted)] uppercase tracking-widest">
+        {label}
+      </p>
     </motion.div>
   );
 }
+
 
 /* ══════════════════════════════════════════════════════════════════
    STATIC DATA
@@ -264,8 +278,8 @@ function StatItem({ value, label, index, inView }: StatItemProps) {
 const STATS = [
   { value: '10+', label: 'Projets livrés' },
   { value: '3',   label: 'Hackathons' },
-  { value: '4',   label: 'Experts tech' },
-  { value: '24/7',label: 'Support client' },
+  { value: '7',   label: 'Experts tech' },
+  { value: '24/7', label: 'Support client' },
 ];
 
 const CLIENT_TYPES = [
