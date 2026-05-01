@@ -23,7 +23,7 @@ const CONTACT_INFOS = [
     icon: Phone,
     label: 'Téléphones',
     values: [
-      { display: '+221 76 826 31 44', href: 'tel:+221768263144' },
+      { display: '+221 76 548 90 19', href: 'tel:+22176 548 90 19' },
     ],
     
     sub: 'Lun–Ven, 9h–18h',
@@ -251,7 +251,7 @@ const Contact = () => {
 
           {/* WhatsApp CTA card */}
           <motion.a
-            href="https://wa.me/221768263144"
+            href="https://wa.me/22176 548 90 19"
             target="_blank"
             rel="noopener noreferrer"
             initial={{ opacity: 0, x: -24 }}
@@ -341,7 +341,7 @@ const Contact = () => {
             </p>
             <div className="flex flex-wrap justify-center gap-4 pt-4">
               <a
-                href="https://wa.me/221768263144"
+                href="https://wa.me/22176 548 90 19"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white text-brand-primary hover:bg-white/90 px-10 py-5 rounded-2xl font-bold text-lg transition-all shadow-xl inline-flex items-center gap-2 group"

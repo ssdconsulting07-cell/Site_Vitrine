@@ -15,7 +15,7 @@ const SOCIALS: { Icon: React.ElementType; href: string; label: string }[] = [
   { Icon: FaLinkedinIn, href: 'https://www.linkedin.com/in/ssd-consulting-429046407?utm_source=share_via&utm_content=profile&utm_medium=member_ios', label: 'LinkedIn' },
   { Icon: FaXTwitter,   href: 'https://x.com/ssdconsulting07?s=21', label: 'X / Twitter' },
   { Icon: FaGithub,     href: 'https://github.com/ssdconsulting07-cell', label: 'GitHub' },
-  { Icon: FaWhatsapp,   href: 'https://wa.me/221768263144', label: 'WhatsApp' },
+  { Icon: FaWhatsapp,   href: 'https://wa.me/22176 548 90 19', label: 'WhatsApp' },
   { Icon: FaTiktok,     href: 'https://www.tiktok.com/@ssdconsulting07?_r=1&_t=ZS-95tqxqbuH48', label: 'TikTok' },
   { Icon: FaInstagram,  href: 'https://www.instagram.com/', label: 'Instagram' },
   { Icon: FaFacebookF,  href: 'https://www.facebook.com/share/1LB6YbBREM/?mibextid=wwXIfr', label: 'Facebook' },
@@ -145,7 +145,7 @@ const Footer = () => {
             </div>
             <div className="flex items-center gap-3">
               <Phone className="text-brand-primary shrink-0" size={16} />
-              <span>+221 76 826 31 44 </span>
+              <span>+221 76 548 90 19 </span>
               
             </div>
             <div className="flex items-center gap-3">
@@ -156,7 +156,7 @@ const Footer = () => {
 
           {/* WhatsApp quick CTA */}
           <a
-            href="https://wa.me/221768263144"
+            href="https://wa.me/22176 548 90 19"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-xs font-bold text-brand-primary border border-brand-primary/30 rounded-xl px-4 py-2.5 hover:bg-brand-primary hover:text-white transition-all"

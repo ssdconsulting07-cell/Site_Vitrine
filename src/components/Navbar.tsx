@@ -106,7 +106,7 @@ const Navbar = () => {
 
             {/* Quick contact WhatsApp */}
             <a
-              href="https://wa.me/221768263144"
+              href="https://wa.me/22176 548 90 19"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded-lg hover:bg-[var(--accent)] text-[var(--muted)] hover:text-brand-primary transition-colors"
@@ -206,13 +206,13 @@ const Navbar = () => {
 
               {/* WhatsApp mobile */}
               <a
-                href="https://wa.me/221768263144"
+                href="https://wa.me/22176 548 90 19"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl border border-[var(--border)] text-sm font-medium text-[var(--muted)] hover:border-brand-primary hover:text-brand-primary transition-colors"
               >
                 <Phone size={15} />
-                +221 76 826 31 44
+                +221 76 548 90 19
               </a>
             </div>
           </motion.div>

@@ -4,9 +4,13 @@ export const TEAM: TeamMember[] = [
   {
     id: '1',
     name: 'Modou Ndiaye',
-    role: 'CEO & Fondateur',
-    skills: ['Management', 'Stratégie', 'Innovation'],
-    bio: 'Visionnaire et leader, Modou dirige SSD Consulting avec une passion pour l\'excellence technologique.',
+    role: 'CTO & DevOps Engineer',
+    skills: [
+      'Leadership Technique',
+      'Cloud Engineering',
+      'Innovation Digitale'
+    ],
+    bio: 'Passionné par la technologie et l’innovation, Modou guide la stratégie technique de SSD Consulting en développant des solutions modernes, automatisées et pensées pour la croissance.',
     avatar: '/modoundiaye.jpeg'
   },
   {

@@ -25,7 +25,7 @@ React • Next.js • TypeScript • Tailwind CSS • Laravel • Node.js • Ex
 
 🌐 https://ssd-consulting.tech/
 📩 [ssdconsulting07@gmail.com](mailto:ssdconsulting07@gmail.com)
-📞 +221 76 826 31 44 • +221 77 469 13 12
+📞 +221 76 548 90 19 • +221 77 469 13 12
 📍 Dakar, Senegal
 
 Innovation • Design • Performance
